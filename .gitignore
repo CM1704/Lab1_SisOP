@@ -1,0 +1,10 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs locales
+*.log
+
+# Variables de entorno reales (si llegás a crearlas)
+.env
